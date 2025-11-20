@@ -1,0 +1,16 @@
+{
+  "stockouts": {
+    "Masala Chai": 1,
+    "Tea Leaves 250g": 0,
+    "Biscuits Pack": 0,
+    "Chocolates (small)": 0,
+    "Instant Noodles": 0
+  },
+  "avg_days_on_hand": {
+    "Masala Chai": 273.46666666666664,
+    "Tea Leaves 250g": 399.53333333333336,
+    "Biscuits Pack": 377.76666666666665,
+    "Chocolates (small)": 322.98333333333335,
+    "Instant Noodles": 233.85
+  }
+}
